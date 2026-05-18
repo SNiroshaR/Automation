@@ -11,6 +11,7 @@ public class LoginPage extends BaseTest{
 	
 	public void close_login_popup() {
 		clickElement(btn_close);
+		System.out.println("Testing done");
 	}
 
 }
