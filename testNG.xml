@@ -1,0 +1,15 @@
+<suite name="Testng Suite">
+
+  
+  <listeners>
+    <listener class-name="Listners.CustomListners"/>
+  </listeners>
+
+  
+  <test name="Test Name1">
+    <classes>
+      <class name="tests.FlipkartTest"/>
+    </classes>
+  </test>
+
+</suite>
